@@ -1,0 +1,20 @@
+project:
+  name: fondosi_d_regional
+  description: Limpieza y agregación de inversiones GBARD por región.
+
+etl:
+  source_path: data/raw/gore_rdi_investment_data.csv
+  output_clean_table: data/processed/gore_rdi_clean.parquet
+  output_clean_csv: data/processed/gore_rdi_clean.csv
+  output_summary_table: data/processed/gore_rdi_summary.csv
+  delimiter: ","
+  decimal: ","
+  date_column: "Año"
+  region_column: "Región"
+  amount_column: "GBARD (Miles $ corr.)"
+  min_year: 2015
+  include_regions:
+    - Los Ríos
+    - Biobío
+    - La Araucanía
+    - Los Lagos
