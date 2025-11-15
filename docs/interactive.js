@@ -9,11 +9,27 @@ document.addEventListener('DOMContentLoaded', () => {
   const modal = document.getElementById('configModal');
   const closeBtn = modal?.querySelector('.close');
   const statusMessage = document.getElementById('status-message');
+  const reloadableCharts = {
+    'los-rios-programas': ['2ca5cdba-9472-4f44-8bda-9f93f0b97431'],
+    'los-rios-instituciones': ['df860b29-f804-41ab-8ea2-08917551bdb7']
+  };
 
   const setStatus = (message, type = 'info') => {
     if (!statusMessage) return;
     statusMessage.textContent = message;
     statusMessage.className = `status-message status-${type}`;
+  };
+
+  const triggerReloadEffect = sectionId => {
+    const graphIds = reloadableCharts[sectionId];
+    if (!graphIds) return;
+    graphIds.forEach(graphId => {
+      const graph = document.getElementById(graphId);
+      if (!graph) return;
+      graph.classList.remove('reload-effect');
+      void graph.offsetWidth;
+      graph.classList.add('reload-effect');
+    });
   };
 
   const activateSection = (sectionId, options = { scroll: true }) => {
@@ -31,6 +47,8 @@ document.addEventListener('DOMContentLoaded', () => {
         targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     }
+
+    triggerReloadEffect(sectionId);
   };
 
   navLinks.forEach(link => {
@@ -140,4 +158,5 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Aseguramos que la sección de programas esté visible al cargar la página.
   activateSection('los-rios-programas', { scroll: false });
+  triggerReloadEffect('los-rios-programas');
 });

@@ -207,6 +207,28 @@ body {
     overflow-x: auto;
 }
 
+.plotly-embed.reload-effect {
+    animation: plot-reload 0.85s ease-out;
+}
+
+@keyframes plot-reload {
+    0% {
+        opacity: 0.7;
+        transform: scale(0.995);
+        filter: hue-rotate(0deg) brightness(0.98);
+    }
+    55% {
+        opacity: 1;
+        transform: scale(1.005);
+        filter: hue-rotate(-2deg) brightness(1.02);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+        filter: hue-rotate(0deg) brightness(1);
+    }
+}
+
 .plotly-embed > div:first-child {
     width: 100%;
 }
