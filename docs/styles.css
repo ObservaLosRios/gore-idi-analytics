@@ -198,6 +198,7 @@ body {
 }
 
 .plotly-embed {
+    position: relative;
     width: 100%;
     min-height: 760px;
     border-radius: 16px;
@@ -205,6 +206,56 @@ body {
     box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
     padding: 18px;
     overflow-x: auto;
+}
+
+.csv-download-btn {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 5;
+    appearance: none;
+    border: 1px solid #1B4F72;
+    background: #1B4F72;
+    color: #ffffff;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.csv-download-icon {
+    width: 18px;
+    height: 18px;
+    display: inline-block;
+    background-color: #ffffff;
+
+    /* Inline SVG mask to keep icon crisp and theme-consistent */
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Cpath%20d%3D'M32%2010%20V36'%20stroke%3D'black'%20stroke-width%3D'8'%20stroke-linecap%3D'round'%2F%3E%3Cpath%20d%3D'M18%2026%20L32%2040%20L46%2026'%20stroke%3D'black'%20stroke-width%3D'8'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3Cpath%20d%3D'M10%2052%20H54'%20stroke%3D'black'%20stroke-width%3D'10'%20stroke-linecap%3D'round'%2F%3E%3C%2Fsvg%3E");
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+
+    mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Cpath%20d%3D'M32%2010%20V36'%20stroke%3D'black'%20stroke-width%3D'8'%20stroke-linecap%3D'round'%2F%3E%3Cpath%20d%3D'M18%2026%20L32%2040%20L46%2026'%20stroke%3D'black'%20stroke-width%3D'8'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3Cpath%20d%3D'M10%2052%20H54'%20stroke%3D'black'%20stroke-width%3D'10'%20stroke-linecap%3D'round'%2F%3E%3C%2Fsvg%3E");
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+}
+
+.csv-download-btn:hover {
+    filter: brightness(1.05);
+}
+
+.csv-download-btn:focus-visible {
+    outline: 2px solid #1B4F72;
+    outline-offset: 2px;
 }
 
 .plotly-embed.reload-effect {

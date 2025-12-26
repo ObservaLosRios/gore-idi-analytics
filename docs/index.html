@@ -4,7 +4,7 @@
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>
-      Observatorio Regional de Inversión en I+D · Los Ríos
+      Inversión en I+D (presupuesto público) en la región de Los Ríos
     </title>
     <link href="styles.css" rel="stylesheet"/>
   </head>
@@ -17,7 +17,7 @@
       </div>
       <div class="header-content">
         <h1 class="main-title" id="main-title">
-          Observatorio Regional de Inversión en I+D
+          Inversión en I+D (presupuesto público) en la región de Los Ríos
         </h1>
         <p class="subtitle" id="subtitle">
           Universidad Austral de Chile - Centro de Estudios Regionales
@@ -27,17 +27,17 @@
     <!-- Navegación -->
     <nav class="nav-container">
       <div class="nav-links" id="nav-links">
-        <span class="nav-link active" data-section="los-rios-programas">
-          Los Ríos · Programas
-        </span>
-        <span class="nav-link" data-section="los-rios-instituciones">
-          Los Ríos · Instituciones
+        <span class="nav-link active" data-section="comparacion-tendencia">
+          Comparación Regional · Tendencia anual
         </span>
         <span class="nav-link" data-section="comparacion-programas">
           Comparación Regional · Programas
         </span>
-        <span class="nav-link" data-section="comparacion-tendencia">
-          Comparación Regional · Tendencia anual
+        <span class="nav-link" data-section="los-rios-instituciones">
+          Los Ríos · Instituciones
+        </span>
+        <span class="nav-link" data-section="los-rios-programas">
+          Los Ríos · Programas
         </span>
       </div>
     </nav>
@@ -62,59 +62,8 @@
           </div>
         </div>
       </section>
-      <!-- Visualización: Programas Los Ríos -->
-      <section class="section active" id="los-rios-programas">
-        <h2 class="section-title">
-          Los Ríos · Programas con mayor presupuesto público en I+D
-        </h2>
-        <p class="section-description">
-          Comparación de los programas priorizados para la región, resaltando aquellos con mayor inversión GBARD durante el último período disponible.
-        </p>
-        <div class="chart-section">
-          <!-- BEGIN EMBED: Los Ríos · Programas -->
-          <div class="plotly-embed" data-figure="los-rios-programas">
-            <div class="plotly-graph-div plotly-chart" id="2ca5cdba-9472-4f44-8bda-9f93f0b97431">
-            </div>
-          </div>
-          <!-- END EMBED: Los Ríos · Programas -->
-        </div>
-      </section>
-      <!-- Visualización: Instituciones Los Ríos -->
-      <section class="section" id="los-rios-instituciones">
-        <h2 class="section-title">
-          Los Ríos · Instituciones con mayor ejecución de fondos I+D
-        </h2>
-        <p class="section-description">
-          Detalle de los organismos y universidades que concentran la ejecución de los recursos públicos destinados a investigación y desarrollo en la región.
-        </p>
-        <div class="chart-section">
-          <!-- BEGIN EMBED: Los Ríos · Instituciones -->
-          <div class="plotly-embed" data-figure="los-rios-instituciones">
-            <div class="plotly-graph-div plotly-chart" id="df860b29-f804-41ab-8ea2-08917551bdb7">
-            </div>
-          </div>
-          <!-- END EMBED: Los Ríos · Instituciones -->
-        </div>
-      </section>
-      <!-- Visualización: Comparación regional de programas -->
-      <section class="section" id="comparacion-programas">
-        <h2 class="section-title">
-          Comparación regional · Programas estratégicos
-        </h2>
-        <p class="section-description">
-          Contraste entre regiones para los principales programas GBARD vinculados a innovación, investigación aplicada y transferencia tecnológica.
-        </p>
-        <div class="chart-section">
-          <!-- BEGIN EMBED: Comparación regional · Programas estratégicos -->
-          <div class="plotly-embed" data-figure="comparacion-programas">
-            <div class="plotly-graph-div plotly-chart" id="4721efd9-aef9-4230-9b91-f2d947291697">
-            </div>
-          </div>
-          <!-- END EMBED: Comparación regional · Programas estratégicos -->
-        </div>
-      </section>
       <!-- Visualización: Evolución anual -->
-      <section class="section" id="comparacion-tendencia">
+      <section class="section active" id="comparacion-tendencia">
         <h2 class="section-title">
           Comparación regional · Evolución anual del gasto GBARD
         </h2>
@@ -128,6 +77,57 @@
             </div>
           </div>
           <!-- END EMBED: Comparación regional · Evolución anual del gasto GBARD -->
+        </div>
+      </section>
+      <!-- Visualización: Comparación regional de programas -->
+      <section class="section" id="comparacion-programas">
+        <h2 class="section-title">
+          Comparación regional de los montos de programas estratégicos en I+D
+        </h2>
+        <p class="section-description">
+          Contraste entre regiones para los principales programas GBARD vinculados a innovación, investigación aplicada y transferencia tecnológica.
+        </p>
+        <div class="chart-section">
+          <!-- BEGIN EMBED: Comparación regional · Programas estratégicos -->
+          <div class="plotly-embed" data-figure="comparacion-programas">
+            <div class="plotly-graph-div plotly-chart" id="4721efd9-aef9-4230-9b91-f2d947291697">
+            </div>
+          </div>
+          <!-- END EMBED: Comparación regional · Programas estratégicos -->
+        </div>
+      </section>
+      <!-- Visualización: Instituciones Los Ríos -->
+      <section class="section" id="los-rios-instituciones">
+        <h2 class="section-title">
+          Instituciones con mayor presupuesto público en I+D región de Los Ríos
+        </h2>
+        <p class="section-description">
+          Detalle de los organismos y universidades que concentran el presupuesto público destinado a investigación y desarrollo en la región.
+        </p>
+        <div class="chart-section">
+          <!-- BEGIN EMBED: Los Ríos · Instituciones -->
+          <div class="plotly-embed" data-figure="los-rios-instituciones">
+            <div class="plotly-graph-div plotly-chart" id="df860b29-f804-41ab-8ea2-08917551bdb7">
+            </div>
+          </div>
+          <!-- END EMBED: Los Ríos · Instituciones -->
+        </div>
+      </section>
+      <!-- Visualización: Programas Los Ríos -->
+      <section class="section" id="los-rios-programas">
+        <h2 class="section-title">
+          Los Ríos · Programas con mayor presupuesto público en I+D
+        </h2>
+        <p class="section-description">
+          Comparación de los programas priorizados para la región, resaltando aquellos con mayor inversión GBARD durante el último período disponible.
+        </p>
+        <div class="chart-section">
+          <!-- BEGIN EMBED: Los Ríos · Programas -->
+          <div class="plotly-embed" data-figure="los-rios-programas">
+            <div class="plotly-graph-div plotly-chart" id="2ca5cdba-9472-4f44-8bda-9f93f0b97431">
+            </div>
+          </div>
+          <!-- END EMBED: Los Ríos · Programas -->
         </div>
       </section>
       <!-- Secciones dinámicas se generarán aquí -->
